@@ -1,0 +1,20 @@
+test_avl (test_dsa.DSATests.test_avl) ... ok
+test_binary (test_dsa.DSATests.test_binary) ... ok
+test_hash (test_dsa.DSATests.test_hash) ... ok
+test_heap (test_dsa.DSATests.test_heap) ... ok
+test_linked (test_dsa.DSATests.test_linked) ... ok
+test_merge (test_dsa.DSATests.test_merge) ... ok
+test_queue (test_dsa.DSATests.test_queue) ... ok
+test_stack (test_dsa.DSATests.test_stack) ... ok
+test_trie (test_dsa.DSATests.test_trie) ... ok
+test_backup_reports_overdue (test_inventory.InventoryTests.test_backup_reports_overdue) ... ok
+test_damaged_and_persistence (test_inventory.InventoryTests.test_damaged_and_persistence) ... ok
+test_fifo_undo (test_inventory.InventoryTests.test_fifo_undo) ... ok
+test_lock (test_inventory.InventoryTests.test_lock) ... ok
+test_photo_search_delete (test_inventory.InventoryTests.test_photo_search_delete) ... ok
+test_roles_and_reserve (test_inventory.InventoryTests.test_roles_and_reserve) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.685s
+
+OK

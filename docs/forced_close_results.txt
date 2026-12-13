@@ -1,0 +1,1 @@
+Abrupt process exit: uncommitted changes rolled back; committed changes persisted; integrity_check ok (Linux SQLite).

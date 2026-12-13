@@ -1,0 +1,1 @@
+GUI smoke passed: login setup screen, dashboard, live filtering, details, sign-out.

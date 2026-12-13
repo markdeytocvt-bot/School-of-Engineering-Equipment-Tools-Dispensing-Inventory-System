@@ -1,0 +1,28 @@
+{
+  "records": 5000,
+  "service_startup_ms": 176.857,
+  "linear_exact": {
+    "median_ms": 0.088921,
+    "max_ms": 0.301545
+  },
+  "binary_exact": {
+    "median_ms": 0.001948,
+    "max_ms": 0.080809
+  },
+  "hash_exact": {
+    "median_ms": 0.001162,
+    "max_ms": 0.003575
+  },
+  "service_exact": {
+    "median_ms": 0.008703,
+    "max_ms": 0.19642
+  },
+  "service_prefix": {
+    "median_ms": 0.314689,
+    "max_ms": 23.627917
+  },
+  "service_category": {
+    "median_ms": 0.213255,
+    "max_ms": 0.427261
+  }
+}
